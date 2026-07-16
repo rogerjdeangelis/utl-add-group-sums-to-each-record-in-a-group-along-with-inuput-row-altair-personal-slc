@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_group_sums",
+  "source_file": "utl-add-group-sums-to-each-record-in-a-group-along-with-inuput-row-altair-personal-slc.sas",
+  "source_blob_sha": "472401d6416cd6dc18e213844db1ed93e7b09a28",
+  "source_commit": "5d35861de8c5da5c3de943978076164a661ee962",
+  "notes": "Repo's second worked example (the streaminit(12345) + monotonic() self-join variant) adapted to run standalone: the LIBNAME EXCEL target (d:/xls/rand.xls) is swapped for a WORK table so the same PROC SQL join logic runs without a Windows OLEDB engine. Technique unchanged: monotonic() rowid attached per input row, then left join to a GROUP BY x summary so every record carries the sum of its own group (sx) next to its own value (x) and rowid -- the 'group sums to each record along with input row' result the repo title describes. Added a PROC PRINT to surface the result as listing output."
+}
